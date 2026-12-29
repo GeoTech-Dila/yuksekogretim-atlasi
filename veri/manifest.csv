@@ -1,0 +1,12 @@
+﻿dosya,bayt,sha256,erişim,yıl,kaynak,kapsam
+baslangic.csv,170387,6f7252a790375d62465815c4b81ead3639748704be86799547d98dd664219ee4,2026-12-28,belirtilmedi,V1 osm.csv (yerel kopya),analiz
+il.json,241284,5034488aa6c0fcbca6b69a02e1c1c0f40bf9294a1fdbd7c6d2b48ebbbac8884b,2026-12-28,belirtilmedi,https://raw.githubusercontent.com/cihadturhan/tr-geojson/master/geo/tr-cities-utf8.json,analiz
+list.json,18478,21da2356488fc0a09dd985b624b9651721cb1955d5e51d2210b00b63de7fb10b,2026-12-28,belirtilmedi,https://yokatlas.yok.gov.tr/api/tercih-kilavuz/universiteler,analiz
+nufus.csv,2859,6479f8897f90e1999ec563882a1efa02780ab44e04e2f72467a67a1146845392,2026-12-28,2025,https://veriportali.tuik.gov.tr/api/tr/data/downloads?p=1o27uzxJXB2RmpTCQt2L4MG3Ks9eO1ZwGlsyCRfde61d1WY7MG1o2Vs8YwtayjlQU2x6J6DTQ9VHqanCaFkTjAXj3UmcHuW4VlaMBrDS%2Blw%3D&t=y#page=38 | https://veriportali.tuik.gov.tr/api/tr/data/downloads?p=0gGchFRwBIw40QR0aA%2BGEUW1wbe84QtjRoSVkeWGgZm%2FmeD3WiZWMjmChRMI2mAuz9jmkjU%2BbrJErvQJtW0sCLJwdm55NWL4vpGbPHmS274%3D&t=y#page=29,analiz
+tab0.xlsx,1426602,07031579f7a732f9049b9e7c97dc52a980dede404ce1f378339e9d0e51085534,2026-12-28,2025,https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/YERLESTİRME/tablo3_ykd25082025.xlsx,analiz
+tab1.xlsx,1827026,8def915efd6bbce1f74274bb41e750718f17fa90de337d320fa072153a14c055,2026-12-28,2025,https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/YERLESTİRME/tablo4_ykd25082025.xlsx,analiz
+tr.json,1605921,951e4cb51ca6689219463c8b4c7549ffe57ff5c7f9d34fb535d31b9009b134e1,2026-12-28,2026,https://overpass.kumi.systems/api/interpreter,analiz
+universiteler.xlsx,652877,1496d3d0baa24d57881c0b797b1ff69ce4334c0b74237c1074b636e1b440cc22,2026-12-28,belirtilmedi,https://raw.githubusercontent.com/tuncaydamlar/uniturkiye/main/universiteler.xlsx,kontrol / kullanılmadı
+university.json,35827,cf8247281b09e3b8d9fd184f7729ca0fbedf9a6ff182be41db973f37825f7e8b,2026-12-28,belirtilmedi,https://raw.githubusercontent.com/tuncaydamlar/uniturkiye/main/university.json,analiz
+ogrenci.csv,1245,2dd71fd457c6dc11c805c271fb073619a47ab86b9d243d3cc69e11c406780e22,2026-12-28,2025-26,https://www.unistatistik.bid/listeler/illere-gore-ogrenci-sayisi,analiz
+sayfa3_taban.png,116641,f62f12ab61661f791120152259df941bf211925a0efbe73ff8995d4e1c0d12f0,2026-12-28,2026,Önceki lila paftadan harita altlığı • OSM,analiz

@@ -1,0 +1,6 @@
+81 il • EPSG:4326 → +proj=laea +lat_0=39 +lon_0=35 +ellps=WGS84 +units=m
+UniTürkiye 206 • YÖK ad karşılığı 204 • kod tekrarları 0
+OSM tr.json 2026-12-28T19:37:05Z • gelen 867 • kullanılan 867 • ilk geometrisi geçersiz 0 • il atanamayan 9
+Kurum bağlantısı 789 • atanmayan 78 • alan adayı 518
+Kırpılmış birleşim 237.020 km² • mükerrer 2867597.6 m² • devlet/vakıf kesişimi 0.0 m²
+Kurum toplamı, benzersiz kodlar, alan bileşenleri ve m²/km² kontrolleri geçti.
