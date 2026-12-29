@@ -21,6 +21,7 @@ if '--pafta' in sys.argv or '--video' in sys.argv:
     shutil.copyfile(out/'raw/sayfa3_taban.png',out/'Lila/pafta3.png')
     run('sayfa3.py')
     run('anlat.py')
+    run('kirikkale.py')
 if '--video' in sys.argv:
     run('uret.py')
 print('Çıktı klasörü:',out)
