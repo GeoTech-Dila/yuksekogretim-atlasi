@@ -1,6 +1,6 @@
 # Türkiye Yükseköğretim Mekânsal Atlası
 
-[**Videoyu izle ve atlası incele**](https://geotech-dila.github.io/yuksekogretim-atlasi/) · [Orijinal videoyu indir](https://github.com/GeoTech-Dila/yuksekogretim-atlasi/releases/download/v1.0/atlas-orijinal.mp4) · [Portföy](https://geotech-dila.github.io/)
+[**Videoyu izle ve atlası incele**](https://geotech-dila.github.io/yuksekogretim-atlasi/) · [Videoyu indir](https://geotech-dila.github.io/yuksekogretim-atlasi/atlas.mp4) · [Portföy](https://geotech-dila.github.io/)
 
 [![Türkiye Yükseköğretim Mekânsal Atlası](kapak.jpg)](https://geotech-dila.github.io/yuksekogretim-atlasi/)
 
