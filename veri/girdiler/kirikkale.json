@@ -1,0 +1,111 @@
+{
+ "erişim": "2026-12-29",
+ "kaynak": "https://nominatim.openstreetmap.org/lookup?osm_ids=W258632182&format=jsonv2&polygon_geojson=1",
+ "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+ "elements": [
+  {
+   "type": "way",
+   "id": 258632182,
+   "geometry": [
+    {
+     "lat": 39.8861871,
+     "lon": 33.4385977
+    },
+    {
+     "lat": 39.8830567,
+     "lon": 33.4404426
+    },
+    {
+     "lat": 39.880982,
+     "lon": 33.4399062
+    },
+    {
+     "lat": 39.8735052,
+     "lon": 33.4457456
+    },
+    {
+     "lat": 39.8725166,
+     "lon": 33.4462402
+    },
+    {
+     "lat": 39.8722223,
+     "lon": 33.4464486
+    },
+    {
+     "lat": 39.8719352,
+     "lon": 33.4467384
+    },
+    {
+     "lat": 39.8705971,
+     "lon": 33.4486643
+    },
+    {
+     "lat": 39.8688432,
+     "lon": 33.4519785
+    },
+    {
+     "lat": 39.8701588,
+     "lon": 33.4523039
+    },
+    {
+     "lat": 39.8703434,
+     "lon": 33.452564
+    },
+    {
+     "lat": 39.8706474,
+     "lon": 33.4533032
+    },
+    {
+     "lat": 39.8699358,
+     "lon": 33.4554523
+    },
+    {
+     "lat": 39.8732129,
+     "lon": 33.4571541
+    },
+    {
+     "lat": 39.879982,
+     "lon": 33.4578472
+    },
+    {
+     "lat": 39.8818202,
+     "lon": 33.4532521
+    },
+    {
+     "lat": 39.8824466,
+     "lon": 33.4522206
+    },
+    {
+     "lat": 39.8853556,
+     "lon": 33.4501311
+    },
+    {
+     "lat": 39.8874497,
+     "lon": 33.4459353
+    },
+    {
+     "lat": 39.8879408,
+     "lon": 33.4444809
+    },
+    {
+     "lat": 39.8890978,
+     "lon": 33.443594
+    },
+    {
+     "lat": 39.8876966,
+     "lon": 33.44103
+    },
+    {
+     "lat": 39.8861871,
+     "lon": 33.4385977
+    }
+   ],
+   "tags": {
+    "amenity": "college",
+    "name": "Kırıkkale Üniversitesi Kampüsü"
+   },
+   "il": "Kırıkkale"
+  }
+ ],
+ "il_kaynağı": "Nominatim adresi: Yahşihan, Kırıkkale. OSM il sınırı (relation/223423) kampüsü tümüyle içerir. girdiler/il.json sınırı bu noktada yaklaşık 4,4 km sapar ve kampüsü Ankara'ya düşürür."
+}

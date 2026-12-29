@@ -24,13 +24,13 @@ doluluk,float64,81
 kayitli,int64,0
 yks_basvuru,float64,81
 tercih,float64,81
-m2_genc,float64,1
+m2_genc,float64,0
 m2_ogrenci,float64,81
-endeks,float64,1
+endeks,float64,0
 toplam,int64,0
 cocuk,int64,0
 n15_17,int64,0
 n15_24,int64,0
 kapsam,str,0
-m2_yetiskin,float64,1
-endeks18,float64,1
+m2_yetiskin,float64,0
+endeks18,float64,0

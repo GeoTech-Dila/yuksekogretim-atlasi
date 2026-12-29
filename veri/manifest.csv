@@ -10,3 +10,4 @@ universiteler.xlsx,652877,1496d3d0baa24d57881c0b797b1ff69ce4334c0b74237c1074b636
 university.json,35827,cf8247281b09e3b8d9fd184f7729ca0fbedf9a6ff182be41db973f37825f7e8b,2026-12-28,belirtilmedi,https://raw.githubusercontent.com/tuncaydamlar/uniturkiye/main/university.json,analiz
 ogrenci.csv,1245,2dd71fd457c6dc11c805c271fb073619a47ab86b9d243d3cc69e11c406780e22,2026-12-28,2025-26,https://www.unistatistik.bid/listeler/illere-gore-ogrenci-sayisi,analiz
 sayfa3_taban.png,116641,f62f12ab61661f791120152259df941bf211925a0efbe73ff8995d4e1c0d12f0,2026-12-28,2026,Önceki lila paftadan harita altlığı • OSM,analiz
+kirikkale.json,2025,bbff8d9bb37a5c418807f1aa1836d0b31570bbefa6782e21c6899c9d4824cdd6,2026-12-29,2026,https://nominatim.openstreetmap.org/lookup?osm_ids=W258632182&format=jsonv2&polygon_geojson=1,analiz / amenity=college etiketli Kırıkkale Üniversitesi kampüsü

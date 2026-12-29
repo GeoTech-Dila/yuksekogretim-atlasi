@@ -13,10 +13,12 @@ def txt(x,y,v,z=28,b=False,c=ink,right=None):
  d.text((x,y),v,font=f,fill=c,anchor='lt')
 txt(60,185,'Örneğin tek bir üniversitenin merkez kampüsü, tıp fakültesi, mühendislik fakültesi ve farklı ilçelerdeki meslek',32)
 txt(60,230,'yüksekokulları haritada ayrı ayrı kayıtlı olabiliyor.',32)
-txt(60,292,'Türkiye genelinde OpenStreetMap üzerinden 867 kayıt elde ettik.',32,True,teal)
+txt(60,292,'Türkiye genelinde OpenStreetMap üzerinden 868 kayıt elde ettik.',32,True,teal)
 im.paste(old.crop((40,250,1410,840)).resize((920,396),Image.Resampling.LANCZOS),(48,351))
+# Altlık görselinde olmayan Kırıkkale Üniversitesi kampüsü (way/258632182)
+d.ellipse((413,504,421,512),fill='#007E76',outline='white')
 d.rounded_rectangle((990,352,1860,741),24,'#EDE5FC')
-for i,(a,b) in enumerate([('İnceleme sonucu','Kayıt sayısı'),('İlk aşamada eşleştirilen','533'),('İkinci incelemede eşleşme önerilen','256'),('Hangi kuruma ait olduğu belirlenemeyen','48'),('Kapsam dışında kalan','30'),('Toplam','867')]):
+for i,(a,b) in enumerate([('İnceleme sonucu','Kayıt sayısı'),('İlk aşamada eşleştirilen','534'),('İkinci incelemede eşleşme önerilen','256'),('Hangi kuruma ait olduğu belirlenemeyen','48'),('Kapsam dışında kalan','30'),('Toplam','868')]):
  y=376+64*i
  txt(1015,y,a,28,i in [0,5],teal if i in [0,5] else ink,1660)
  txt(1670 if not i else 1740,y,b,28,True,teal if i in [0,5] else ink)
@@ -27,8 +29,8 @@ for x,y,col,a,v in [(60,818,'#007E76','Turkuaz:','Devlet üniversitelerine ait o
  txt(x+36,y,a,26,True)
  txt(x+46+int(d.textlength(a,font=ImageFont.truetype('C:/Windows/Fonts/segoeuib.ttf',26))),y,v,26,right=980 if x==60 else 1860)
 d.rounded_rectangle((55,925,1860,1005),18,'#E3F3F2')
-txt(76,949,'789 üniversite olduğu anlamına gelmiyor.',28,True,teal,650)
-txt(650,949,'789 mekânsal kaydın bir yükseköğretim kurumuyla ilişkilendirildiği anlamına geliyor.',28)
+txt(76,949,'790 üniversite olduğu anlamına gelmiyor.',28,True,teal,650)
+txt(650,949,'790 mekânsal kaydın bir yükseköğretim kurumuyla ilişkilendirildiği anlamına geliyor.',28)
 txt(60,1030,'OSM × UniTürkiye   /   Otomatik eşleşmeler saha teyidi içermez',20,False,purple)
 txt(1540,1030,'© OpenStreetMap katkıcıları',20,False,purple)
 im.save(root/'Sayfa_03.png')

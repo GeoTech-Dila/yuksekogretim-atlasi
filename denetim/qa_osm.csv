@@ -1,8 +1,8 @@
 ﻿alan,tip,eksik
 osm,str,0
 ad,str,40
-operator,str,613
-wiki,str,716
+operator,str,614
+wiki,str,717
 kod,str,78
 aday,str,40
 puan,float64,40
@@ -20,6 +20,6 @@ ham_m2,float64,0
 inceleme,str,0
 no,int64,0
 cevre,str,0
-mesafe_m,float64,533
+mesafe_m,float64,534
 birim_kaniti,str,0
 kaynak_url,str,0
