@@ -40,6 +40,13 @@ types=dict(zip(u.code,u.type))
 src='tr.json' if (R/'tr.json').exists() and (R/'tr.json').stat().st_size>500000 else 'overpass.kumi.systems.json'
 osm=read(src)
 assert 'remark' not in osm
+# Kırıkkale Üniversitesi kampüsü OSM'de amenity=college etiketli. university sorgusu bu yüzden getirmedi, kayıt ayrı eklenir.
+ek=read('kirikkale.json')['elements']
+assert not {(a['type'],a['id']) for a in ek}&{(a['type'],a['id']) for a in osm['elements']}
+osm['elements']+=ek
+# Sadeleştirilmiş il sınırı kampüsü Ankara'ya düşürüyor. İli kaynak dosyadaki adresten alınır.
+sabit={a['type']+'/'+str(a['id']):a['il'] for a in ek}
+assert set(sabit.values())<=set(il.name)
 def xy(a):return [(p['lon'],p['lat']) for p in a['geometry']]
 def geom(a):
  if a['type']=='node':return s.Point(a['lon'],a['lat'])
@@ -63,6 +70,7 @@ o=g.GeoDataFrame(rows,crs=4326).to_crs(crs)
 o.geometry=o.make_valid()
 o['pt']=o.representative_point()
 o['kampus_il']=o.pt.map(lambda p:next(iter(il.name.iloc[il.sindex.query(p,predicate='intersects')]),None))
+o['kampus_il']=o.osm.map(sabit).fillna(o.kampus_il)
 print(src,len(o),o.kampus_il.isna().sum())
 if src!='tr.json':o=o[o.kampus_il.notna()].copy()
 wk=o.dropna(subset=['wiki','kod']).groupby('wiki').kod.agg(set)
@@ -82,10 +90,14 @@ il['osm']=il.name.map(o.kampus_il.value_counts()).fillna(0).astype(int)
 b=o[o.alan_adayi]
 for i,r in il.iterrows():
  f=b.iloc[b.sindex.query(r.geometry,predicate='intersects')]
+ f=f[~f.osm.isin(sabit)]
+ e=b[b.osm.map(sabit)==r['name']]
  d,v,unknown=[s.union_all(f.geometry[mask]).intersection(r.geometry) for mask in [f.tur=='DEVLET',f.tur.str.startswith('VAKIF'),f.tur=='Belirsiz']]
+ if len(e):
+  d,v,unknown=[z.union(s.union_all(e.geometry[mask])) for z,mask in [(d,e.tur=='DEVLET'),(v,e.tur.str.startswith('VAKIF')),(unknown,e.tur=='Belirsiz')]]
  allz=d.union(v).union(unknown)
  for k,z in zip(['dev_m2','vak_m2','bel_m2','ortak_m2','alan_m2'],[d-v,v-d,unknown-d-v,d.intersection(v),allz]):il.loc[i,k]=z.area
- il.loc[i,'tekrar_m2']=max(0,f.geometry.intersection(r.geometry).area.sum()-allz.area)
+ il.loc[i,'tekrar_m2']=max(0,f.geometry.intersection(r.geometry).area.sum()+e.area.sum()-allz.area)
 il['km2']=il.alan_m2/1e6
 assert (il.alan_m2-il[['dev_m2','vak_m2','bel_m2','ortak_m2']].sum(axis=1)).abs().max()<.1
 assert abs(il.km2.sum()*1e6-il.alan_m2.sum())<.01

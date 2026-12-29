@@ -1,6 +1,6 @@
 # Türkiye Yükseköğretim Mekânsal Atlası
 
-[**Videoyu izle ve atlası incele**](https://geotech-dila.github.io/yuksekogretim-atlasi/) · [Orijinal videoyu indir](https://github.com/GeoTech-Dila/yuksekogretim-atlasi/releases/download/v1.0/atlas-orijinal.mp4) · [Portföy](https://geotech-dila.github.io/)
+[**Videoyu izle ve atlası incele**](https://geotech-dila.github.io/yuksekogretim-atlasi/) · [Videoyu indir](https://geotech-dila.github.io/yuksekogretim-atlasi/atlas.mp4) · [Portföy](https://geotech-dila.github.io/)
 
 [![Türkiye Yükseköğretim Mekânsal Atlası](kapak.jpg)](https://geotech-dila.github.io/yuksekogretim-atlasi/)
 
@@ -34,7 +34,7 @@ Windows ve Segoe UI yazı tipleriyle 11 paftayı da üretmek için `python kod/c
 ## Dosyalar
 
 - `index.html` • Etkileşimli analiz sayfası. Depoyu indirip bu dosyayı tarayıcıda açabilirsiniz.
-- `atlas.mp4` • Web için sıkıştırılmış, sesli 720p video.
+- `atlas.mp4` • Sesli 1080p video. Kırıkkale düzeltmesini içerir.
 - `kapak.jpg` • Videodan alınan önizleme.
 
 ## Kaynaklar ve kapsam
