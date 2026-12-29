@@ -34,7 +34,7 @@ Windows ve Segoe UI yazı tipleriyle 11 paftayı da üretmek için `python kod/c
 ## Dosyalar
 
 - `index.html` • Etkileşimli analiz sayfası. Depoyu indirip bu dosyayı tarayıcıda açabilirsiniz.
-- `atlas.mp4` • Web için sıkıştırılmış, sesli 720p video.
+- `atlas.mp4` • Sesli 1080p video. Kırıkkale düzeltmesini içerir.
 - `kapak.jpg` • Videodan alınan önizleme.
 
 ## Kaynaklar ve kapsam
